@@ -36,6 +36,7 @@ Things to keep in mind:
 * Levels are not procedurally generated because I am incapable of doing so.
 * All of the levels are made using Unreal's [Geometry Brush Actors](https://docs.unrealengine.com/4.27/en-US/Basics/Actors/Brushes/) (or how I like to call them, BSP Brushes). So, optimization is thrown out of the window (bad).
 * I am not that good at Level Design, I barely have ideas.
+* Everything in this game uses [dynamic lighting](https://docs.unrealengine.com/4.27/en-US/BuildingWorlds/LightingAndShadows/), so performance is a bit of a issue to fix for me. If you have a good GPU, the game will run pretty smooth.
 
 The AI for the Howler it's pretty straight forward, he sees you, you run, if you run around him in loops he might lose track of you, he might find you by randomly wandering around the map. Friendly reminder there are two of them in Level 0 :)
 
@@ -46,4 +47,6 @@ In Level 2, there is a Smiler. Make sure you turn off your flashlight whenever g
 
 really lazy to render the screenshot rn
 
-This might sum up the section for now.
+# Levels and it's purposes / descriptions.
+
+TODO; I am tired, i want to move to the next page.
