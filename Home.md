@@ -4,10 +4,12 @@
 # 📔 Welcome to the Budget Backrooms Wiki!
 
 </div>
+
 Here you can find *almost* everything Budget Backrooms related.
 
+## ❓ Introduction
 In this wiki, you'll find detailed information on the game's mechanics, behind the scenes stuff, storyline, characters, and more. Whether you're a seasoned gamer or new to the world of horror games, the wiki has something for everyone.
 
-(i still gotta finish this page)
+
 
 
