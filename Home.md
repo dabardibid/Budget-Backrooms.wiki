@@ -12,4 +12,4 @@ In this wiki, you'll find detailed information on the game's mechanics, behind t
 
 **⚠ Warning: It's my first time ever writing a Wiki, some content may be missing, not make sense, or you will not simply find what you need.
 If you have a specific suggestion or question, please open a issue by [going to the Issues category of the repository](https://github.com/DavidJoacaRo/Budget-Backrooms/issues). I am writing this for those who want to learn about the game's behind-the-scenes mechanics and details without having to download the game's source code.**
-##### (Use your sidebar on the left to browse on different pages. On mobile, scroll down.)
+(Use your sidebar on the left to browse on different pages. On mobile, scroll down.)
