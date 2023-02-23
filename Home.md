@@ -17,4 +17,4 @@ If you have a specific suggestion or question, please open a issue by going to t
 ⚠ **Also by reading the wiki you acknowledge that you'd like to receive major spoilers about the game :)**
 
 ## ❔ Why
-This wiki has been made for everyone. Since the playerbase is tiny, I bet no one was planning to do a Wiki. So I felt generous to write one since no one was going to. The wiki is meant for those who want to learn more about the game's behind-the-scenes mechanics and details without having to download the game's source code, like any other wiki.
+This wiki has been made for everyone. Since the playerbase is tiny, I bet no one was planning to do a Wiki. So I felt generous to write one since no one was going to. The wiki is designed for those who want to learn more about the game's behind-the-scenes mechanics and details without having to download the game's source code, like any other wiki.
