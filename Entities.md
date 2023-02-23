@@ -8,8 +8,7 @@
 This page will cover the available Entities and their behavior. While there isn't an extensive amount of complexity to these mechanics, I'll provide a brief overview of what you can expect. Please note that the AI for The Howler is relatively simple - this isn't Hello Neighbor.
 
 
-
-## About The Howler
+## The Howler
 <div style="float:right; margin: 0px 0px 10px 10px">
  <img align="right" width= 175 src="https://user-images.githubusercontent.com/32200281/220204176-bc3f16db-bb30-4182-9db0-229f616e0d65.png"/>
 </div>
@@ -33,11 +32,11 @@ Calm down, calm down. I didn't understood shit too when I opened Unreal Engine f
 
 Leaving narratives behind, let's analyze.
 
-Ignoring the fancy text that occupies the whole editor window, we can see The Howler walking (no shit sherlock). And two types of green rectangles on the floor.
+Ignoring the fancy text that occupies the whole editor window, we can see The Howler walking (no shit sherlock). And two types of green shapes on the floor.
 * The one with darker outline means, the possible locations of the AI to navigate.
 * The one with lighter and transparent green, followed by a solid green outline, it means where he is headed to go (or to navigate, walk, etc).
 
-<sup>[The direct explanation can be found here]()</sup>
+<sup>[The direct explanation can be found here](https://docs.unrealengine.com/4.27/en-US/InteractiveExperiences/ArtificialIntelligence/NavigationSystem/)</sup>
 
 #### The Blackboard System
 
@@ -64,8 +63,22 @@ From a glance, the AI might look dumb and such, but it is a bit complicated to m
 Did you know?
 * The first prototype of the AI was added way back in [v0.0.3 Alpha](https://github.com/DavidJoacaRo/Budget-Backrooms/releases/tag/v0.0.3-alpha) and it looked like [this](https://imgur.com/a/6R76zFa).
 * I actually lost my mind trying to figure out how to set up the AI.
-* The model has no eyes or any visible ears but somehow can still see you.
+* The model has no eyes or any visible ears but can somehow still chase you
 
-## About The Smiler
+## The Smiler
+<div style="float:right; margin: 0px 0px 10px 10px">
+ <img align="right" width= 255 src="https://user-images.githubusercontent.com/32200281/220783303-5f015df8-9cc6-4030-8192-af79582df187.png"/>
+</div>
 
-TODO: i am sleepy, its 00:56 / 21.02.2023 when writing this shitt i gotta go t osleeep
+The Smiler is an Entity that can be found in Level 2. Usually lurking dark corners, and hating direct bright light.
+
+There is no known reason why he likes to stare at the player.
+
+### Mechanic
+
+When you hear the "*psst!*" the game checks if you have the Flashlight turned on, if yes you'll get jumpscared. If not you're safe, but do not get too close to him. There's no AI implemented whatsoever in The Smiler.
+
+### Trivia Time!
+Did you know?
+* In the game files there's an alternative Smiler [Actor](https://docs.unrealengine.com/4.27/en-US/Basics/Actors/), that uses an alternative [Nextbot-style](https://developer.valvesoftware.com/wiki/NextBot) of AI. By constantly chasing the player around the map, the same as in Level "!".
+* It took me a while to think and develop the idea for The Smiler.
