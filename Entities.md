@@ -59,7 +59,7 @@ From a glance, the AI might look dumb and such, but it is a bit complicated to m
 
 **I think this sums up everything you have to know about the AI, for now. Anyway,**
 
-### Trivia Time!
+### Budget Fact!
 Did you know?
 * The first prototype of the AI was added way back in [v0.0.3 Alpha](https://github.com/DavidJoacaRo/Budget-Backrooms/releases/tag/v0.0.3-alpha) and it looked like [this](https://imgur.com/a/6R76zFa).
 * I actually lost my mind trying to figure out how to set up the AI.
@@ -78,7 +78,7 @@ There is no known reason why he likes to stare at the player.
 
 When you hear the "*psst!*" the game checks if you have the Flashlight turned on, if yes you'll get jumpscared. If not you're safe, but do not get too close to him. There's no AI implemented whatsoever in The Smiler.
 
-### Trivia Time!
+### Budget Fact!
 Did you know?
 * In the game files there's an alternative Smiler [Actor](https://docs.unrealengine.com/4.27/en-US/Basics/Actors/), that uses an alternative [Nextbot-style](https://developer.valvesoftware.com/wiki/NextBot) of AI. By constantly chasing the player around the map, the same as in Level "!".
 * It took me a while to think and develop the idea for The Smiler.
