@@ -1,7 +1,7 @@
 ![bb backrooms wiki banner](https://user-images.githubusercontent.com/32200281/219977628-50921c10-f8d6-41d5-b999-47698613b591.png)
 <div align="center">
 
-# 📔 Welcome to the Budget Backrooms Wiki
+# 📔 Welcome to the Budget Backrooms Wiki!
 
 </div>
 
