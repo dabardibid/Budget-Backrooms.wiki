@@ -39,7 +39,7 @@ I hope you'll learn something and do something better for this game or, of your 
     * 1. You could try deleting the `Source/` and the `.sln` if you **don't planning on using C++**.
     * 2. Keep everything in place and follow [these steps](https://github.com/DavidJoacaRo/Budget-Backrooms/issues/27#issuecomment-1546723543).
     * 3. If none of the above worked, make sure you got all the plugins installed as they are used in the project.
-        * If you are really not willing to pay or download the paid plugins, open the [.uproject](https://github.com/DavidJoacaRo/Budget-Backrooms/blob/main/BudgetBackrooms.uproject). and disable `HardwareData` and `DiscordRichPresence`.
+        * If you are really not willing to pay or download the paid plugins, open the [.uproject](https://github.com/DavidJoacaRo/Budget-Backrooms/blob/main/BudgetBackrooms.uproject). and disable `HardwareData` and `DiscordRichPresence`. //CREDIT NEEDED
             * After that, delete all the nodes that are used by those plugins.
                 * For `Discord Rich Presence`
                     * Check all of the maps, open the Level Blueprint and delete the Discord RPC function.
