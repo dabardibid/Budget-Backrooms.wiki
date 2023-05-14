@@ -1,8 +1,10 @@
 ![bb backrooms wiki modding banner](https://user-images.githubusercontent.com/32200281/232258762-98b0885e-b8b1-42fe-a3d9-62c8b9c530c2.png)
 <div align="center">
-</div>
 
 # About this section
+
+</div>
+
 This section should mostly cover everything about the game's open-source stuff, how to use it, modify and so on.
 
 Well, the game is open source so you're free to see what's hiding behind the blueprint stuff by [downloading the project](https://github.com/DavidJoacaRo/Budget-Backrooms/releases) (not the [binary release](https://github.com/DavidJoacaRo/Budget-Backrooms/releases)).
