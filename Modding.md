@@ -126,7 +126,7 @@ The name of Modpacks for this game usually refers to do your own set of custom m
 Before that,
 
 **It's recommended to:**
-* Do a fork of this repository.
+* Clone the repository locally, good luck uploading it because git-lfs declines me.
 
 * Questions and more can be answered by DM'ing me (David#7643) on Discord or [joining the server](https://discord.gg/WVuTB56ag4).
 
