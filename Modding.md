@@ -33,6 +33,7 @@ I hope you'll learn something and do something better for this game or, of your 
     * If you do not have `HardwareData` and `DiscordRichPresence` plugin (both paid apparently), get them from a reliable source or somehow ask me but shhhhh.
         * After you got `HardwareData` and `DiscordRichPresence`, make sure they in the **engine's plugin folder** and *not* in the `Plugins/` folder of the game.
         * ⚠ **Make sure to download & install the Marketplace plugins, and then open the project. Otherwise you'll run into errors, so best advice to install them before.**
+    * **AMD FSR (AMD FidelityFX Super Resolution 1.0)** plugin can be found [here](https://gpuopen.com/fidelityfx-superresolution/) since it's not available on the Unreal Marketplace.
 
 3. You may be prompted to "rebuild" `BudgetBackrooms` when opening the project.
 * Encountering errors?
