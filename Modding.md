@@ -23,7 +23,7 @@ I hope you'll learn something and do something better for this game or, of your 
 # 📁 Setting up the Project
 ---
 
-* *⚠ If  you're encountering errors or having difficulties, attempt to make an issue and we could see how to fix. This guide is meant to me as simple, not foolproof. Make sure you have everything in order before attempting this*
+* *⚠ If  you're encountering errors or having difficulties, [post an issue](https://github.com/DavidJoacaRo/Budget-Backrooms/issues) and, with your cooperation, we could try fixing your problem. This guide is not foolproof. Make sure you have everything in order before attempting this.*
 
 ---
 
