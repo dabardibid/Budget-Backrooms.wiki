@@ -2,8 +2,10 @@
 <div align="center">
 
 # About this section
-
+###### Last revision on 30.07.2023 (dd.mm.yyyy)
 </div>
+
+Entities play a major role in-game, we
 
 This page will cover the available Entities and their behavior. While there isn't an extensive amount of complexity to these mechanics, I'll provide a brief overview of what you can expect. Please note that the AI for The Howler is relatively simple - this isn't Hello Neighbor.
 

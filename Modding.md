@@ -2,7 +2,7 @@
 <div align="center">
 
 # About this section
-
+###### Last revision on 30.07.2023 (dd.mm.yyyy)
 </div>
 
 This section should mostly cover everything about the game's open-source stuff, how to use it, modify and so on.
@@ -79,6 +79,7 @@ I hope you'll learn something and do something better for this game or, of your 
 
 
 * TODO: add folder paths here for easier access
+    * no david you WILL NOT ADD folder paths becuase it will be CHAOS!!
 
 # 📝 Pull Request Bare Minimum
 
@@ -97,8 +98,9 @@ Well, to be honest with you. I accept everything that goes on with the game. UI,
         * Please at least inspire from existing widgets and try to copy their style.
 
 * Features
-
-    uhhhhhhhh
+    * Make sure the features fit to the game.
+        * When adding funny things, make them game changer, use your brain more than mine.
+    
 
 * AI
     * It should be good enough, and have a good mechanism.
@@ -111,11 +113,14 @@ Well, to be honest with you. I accept everything that goes on with the game. UI,
             * Should be what the Gamemode's title inquires.
             * Improvements and modifications should be explained in the Pull Request's description.
     
-        * New Gamemode? uhhhhhhhhhhhhh no Idea
+        * New Gamemode?
+            * It should fit to the game, (e.g. Practice Mode, Multiplayer, Split-Screen, Catch the Flashlight), you know.. something.
     
     * Maps
 
         * Should use the same "realistic but not so" style like the other levels. A puzzle or mechanism is optional, please also provide infos.
+            * FOR THE LOVE OF GOD DO NOT INSTALL 16 ASSET PACKS ONLY FOR ONE FUCKING MAP, GITHUB IS JUST GONNA SUSPEND MY WHOLE REPOSITORY
+                * Do NOT make zip bombs out of this game.
 
 
 ## 🔧 Notice about Game Mods or Modpacks
@@ -127,9 +132,12 @@ The name of Modpacks for this game usually refers to do your own set of custom m
 Before that,
 
 **It's recommended to:**
-* Clone the repository locally, good luck uploading it because git-lfs declines me.
+* Clone the repository locally, good luck uploading it because Git LFS rejects me.
 
 * Questions and more can be answered by DM'ing me (David#7643) on Discord or [joining the server](https://discord.gg/WVuTB56ag4).
 
 * Do your own stuff, it's your modpack anyways.
+
+* Credit the sound/texture/model authors properly.
+    * Funny joke I forgot to credit them in my own game ;-;
 

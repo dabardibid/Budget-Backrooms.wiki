@@ -2,12 +2,10 @@
 <div align="center">
 
 # About this section
-
+###### Last revision on 30.07.2023 (dd.mm.yyyy)
 </div>
 
-This page will mostly cover the mechanics, map layout, and available entities in each level.
-Here, you'll find detailed information about each level in the game, including a breakdown of the level's mechanics, an overview of the map layout, and information about the available entities. Each level page will provide you with information that will help you navigate the game and achieve success. Whether you're a new player looking to get started, or a seasoned veteran seeking to master every aspect of the game, this section has *almost* everything you need.
-
+Self-explanatory. This *section* will help you through the Levels. Here you'll find each level's mechanic, possible exit, and entity occurence.
 
 ## Entity occurrences
 
@@ -31,7 +29,7 @@ Each level is designed momentarily linear, but encouraging the player to explore
 
 Technically you can speedrun the levels.
 
-Things to keep in mind:
+ℹ️ Things to keep in mind:
 * Levels are not procedurally generated because I am incapable of doing so.
 * All of the levels are made using Unreal's [Geometry Brush Actors](https://docs.unrealengine.com/4.27/en-US/Basics/Actors/Brushes/) (or how I like to call them, BSP Brushes). So, optimization is thrown out of the window (bad).
 * I am not that good at Level Design, I barely have ideas.
@@ -39,25 +37,14 @@ Things to keep in mind:
 
 # Levels
 
-There are currently 6 Levels in Budget Backrooms.
+There are currently 7-8 Levels in Budget Backrooms.
 * Level 0
 * Level 1
-* Level 2
+* Level 2+3 (Lazy to do Level 3, because the mechanic was already in Lv.2)
+* Level 4
 * * Level "Before This Game Existed"
 * * Level "You Cheated"
 * * Level "!" ("Run for your Life")
-
-## Map Renders
-
-### Level 0
-![Map Render of LV0](https://user-images.githubusercontent.com/32200281/220929136-be464301-ce1b-4651-8db1-77f83936a198.png)
-
-### Level 1
-![Attempted render of LV1](https://user-images.githubusercontent.com/32200281/220931180-7a82f554-b3bd-4a97-957d-11bf887b2027.png)
-<sup>I've attempted to do a top-down render but I failed miserably. There you go, an alternate render of the level.<sup/>
-
-### Level 2
-![Map Render of LV2](https://user-images.githubusercontent.com/32200281/220930091-bce05a26-cb2c-43f1-8a1a-78a1d3fe8afb.png)
 
 ---
 
@@ -75,7 +62,7 @@ The fluorescent lighting present in Level 0 hums at a constant frequency. This b
 
 **Level 0**, and by extension, the Backrooms, can be accessed by accidentally noclipping out-of-bounds in normal reality. In addition, many levels can lead one to **Level 0** [¹].
 
-In order to escape **Level 0** you need to explore and find the exit. It usually looks like a white glowing doorstep. Be careful of [The Howler(s)](https://github.com/DavidJoacaRo/Budget-Backrooms/wiki/Entities#the-howler), they usually roam the exit and entrance area.
+In order to escape **Level 0** you need to explore and find the exit. It usually looks like a white glowing doorstep. Be careful of [The Howler(s)](https://github.com/DavidJoacaRo/Budget-Backrooms/wiki/Entities#the-howler), they usually roam the exit and the entrance area.
 
 ## Level 1 | "Habitable Zone"
 <div style="float:right; margin: 0px 0px 10px 10px">
@@ -94,3 +81,9 @@ An known emergency exit has been found at 2nd Floor leading to **Level 2**.
 **Level 2** is a hallway, surrounded by a lot of concrete, construction leftovers, and flickering lights. The zone has a good lighting environment.
 
 There is a dark corner that a [Smiler](https://github.com/DavidJoacaRo/Budget-Backrooms/wiki/Entities#the-smiler) stays there, watching every step. Be careful and keep your flashlight off, they hate bright light.
+
+## Level 4 | "Abandoned Office"
+
+**To be continued, will be available when 0.0.11 Alpha launches :)**
+
+In the meantime you can join the [Discord Server](https://discord.gg/WVuTB56ag4), or you can [contribute to the game](WVuTB56ag4).
