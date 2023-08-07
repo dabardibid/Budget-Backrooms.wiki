@@ -2,7 +2,7 @@
 <div align="center">
 
 # About this section
-###### Last revision on 30.07.2023 (dd.mm.yyyy)
+###### Last revision on 07.08.2023 (dd.mm.yyyy)
 </div>
 
 This section should mostly cover everything about the game's open-source stuff, how to use it, modify and so on.
@@ -25,13 +25,15 @@ I hope you'll learn something and do something better for this game or, of your 
 
 * *⚠ If  you're encountering errors or having difficulties, [post an issue](https://github.com/DavidJoacaRo/Budget-Backrooms/issues) and, with your cooperation, we could try fixing your problem. This guide is not foolproof. Make sure you have everything in order before attempting this.*
 
+* Before that, rename the `.uproject` to anything but not BudgetBackrooms, do this ONLY if you have more copies of the game (like one folder with the fork source code and other the original source code)
+
 ---
 
 1. Download / Clone the project using Git or any other preferred method. (git is required to be up to date with the source code)
 
 2. Make sure to install the required plugins inside the [.uproject](https://github.com/DavidJoacaRo/Budget-Backrooms/blob/main/BudgetBackrooms.uproject).
-    * If you do not have `HardwareData` and `DiscordRichPresence` plugin (both paid apparently), get them from a reliable source or somehow ask me but shhhhh.
-        * After you got `HardwareData` and `DiscordRichPresence`, make sure they in the **engine's plugin folder** and *not* in the `Plugins/` folder of the game.
+    * ~~*If you do not have `HardwareData` and `DiscordRichPresence` plugin (both paid apparently), get them from a reliable source or somehow ask me but shhhhh*~~
+        * ~~After you got `HardwareData` and `DiscordRichPresence`, make sure they in the **engine's plugin folder** and *not* in the `Plugins/` folder of the game.~~ ***ℹ️ Issue was fixed in [this pull request](https://github.com/DavidJoacaRo/Budget-Backrooms/pull/28)***
         * ⚠ **Make sure to download & install the Marketplace plugins, and then open the project. Otherwise you'll run into errors, so best advice to install them before.**
     * **AMD FSR (AMD FidelityFX Super Resolution 1.0)** plugin can be found [here](https://gpuopen.com/fidelityfx-superresolution/) since it's not available on the Unreal Marketplace.
 
@@ -40,16 +42,7 @@ I hope you'll learn something and do something better for this game or, of your 
     * 1. You could try deleting the `Source/` and the `.sln` if you **don't planning on using C++**.
     * 2. Keep everything in place and follow [these steps](https://github.com/DavidJoacaRo/Budget-Backrooms/issues/27#issuecomment-1546723543).
     * 3. If none of the above worked, make sure you got all the plugins installed as they are used in the project.
-        * If you are really not willing to pay or download the paid plugins, open the [.uproject](https://github.com/DavidJoacaRo/Budget-Backrooms/blob/main/BudgetBackrooms.uproject). and disable `HardwareData` and `DiscordRichPresence`. *// tip from `Ap0cal1p3#3818` that worked on some tests*
-            * After that, delete all the nodes that are used by those plugins.
-                * For `Discord Rich Presence`
-                    * Check all of the maps, open the Level Blueprint and delete the Discord RPC function.
-                        * Search for Event Tick and delete Tick Discord.
-                        * Search for Event End Play and delete Shutdown Discord.
-                * For `HardwareData`
-                    * Locate `W_DebV2` Widget (`/Content/Widgets/W_DebV2.uasset`)
-                        * After opening it, delete the nodes that have to do with `HardwareData`
-        * Note that the steps above will make some functions not work. Proceed with caution.
+        * The paid plugin issue was solved [here](https://github.com/DavidJoacaRo/Budget-Backrooms/pull/28)
 * If you don't encounter any (other) errors, proceed to rebuild without doing anything else.
 
 4. Did you get the game's splash screen?
@@ -75,11 +68,6 @@ I hope you'll learn something and do something better for this game or, of your 
     * Level 0 uses the song "Key" made by C418 (sorry C418, I was too scared to email you).
 
     * Main Menu uses a custom song made by me which is available on my [BandLab](https://www.bandlab.com/dabardibid/albums/f27d5d47-02c5-ed11-a8e0-00224844f6cb).
-
-
-
-* TODO: add folder paths here for easier access
-    * no david you WILL NOT ADD folder paths becuase it will be CHAOS!!
 
 # 📝 Pull Request Bare Minimum
 
