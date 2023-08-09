@@ -1,9 +1,12 @@
 ![Budget Backrooms Levels Banner](https://user-images.githubusercontent.com/32200281/220090485-a9cda5b1-b77c-4d92-951d-6a022a4a2ded.png)
 <div align="center">
 
-# About this section
-###### Last revision on 30.07.2023 (dd.mm.yyyy)
+# About this section [⚠️]
+###### Last revision on 09.08.2023 (dd.mm.yyyy)
 </div>
+
+> ⚠️ This page requires a major rewrite since the level order are confirmed to be changed by the 0.0.11 Alpha update. Updating this page might take some time and/or be late.
+
 
 Self-explanatory. This *section* will help you through the Levels. Here you'll find each level's mechanic, possible exit, and entity occurence.
 
