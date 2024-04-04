@@ -3,6 +3,9 @@
 
 # 📔 Welcome to the Budget Backrooms Wiki!
 ###### Last revision on 30.07.2023 (dd.mm.yyyy)
+
+# ⚠ <u> This GitHub Wiki is discontinued, the new wiki can be found at https://davidjoacaro.github.io/Budget-Docs/</u>
+
 </div>
 
 Here you can find *almost* everything Budget Backrooms related.
